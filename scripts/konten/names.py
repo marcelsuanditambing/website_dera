@@ -1,0 +1,35 @@
+# Nama berkas gambar (tanpa ekstensi). Server memilih .drawio.svg/.svg bila ada, lalu .png.
+NAMES = {
+    'III.1': 'gambar-iii-1-alur-analisis-kebutuhan',
+    'III.2': 'gambar-iii-2-struktur-dera',
+    'III.3': 'gambar-iii-3-metamodel-dera',
+    'III.4': 'gambar-iii-4-capability-reference-model',
+    'III.5': 'gambar-iii-5-pola-lintas-domain-c6isr',
+    'III.6': 'gambar-iii-6-architecture-building-blocks',
+    'III.7': 'gambar-iii-7-dera-dalam-enterprise-continuum',
+    'III.8': 'gambar-iii-8-pemanfaatan-dera-pada-adm',
+    'IV.1': 'gambar-iv-1-ruang-lingkup-arsitektur',
+    'IV.2': 'gambar-iv-2-penilaian-kapabilitas-crm',
+    'IV.3': 'gambar-iv-3-konsep-solusi-arsitektur-target',
+    'IV.4': 'gambar-iv-4-struktur-organisasi-kemhan',
+    'IV.5': 'gambar-iv-5-value-stream-kemhan',
+    'IV.6': 'gambar-iv-6-business-capability-map',
+    'IV.7': 'gambar-iv-7-struktur-organisasi-to-be',
+    'IV.8': 'gambar-iv-8-business-capability-map-to-be',
+    'IV.9': 'gambar-iv-9-arsitektur-data-target',
+    'IV.10': 'gambar-iv-10-aplikasi-baseline',
+    'IV.11': 'gambar-iv-11-model-integrasi-aplikasi-target',
+    'IV.12': 'gambar-iv-12-arsitektur-teknologi-baseline',
+    'IV.13': 'gambar-iv-13-arsitektur-teknologi-target',
+    'IV.14': 'gambar-iv-14-ketergantungan-paket-pekerjaan',
+    'IV.15': 'gambar-iv-15-roadmap-arsitektur',
+}
+# Enam gambar yang sudah tersedia sebagai SVG di repo transformasi_kemhan (isinya sama dengan tesis)
+REUSE_SVG = {
+    'IV.4': 'struktur-organisasi-kemhan-permenhan-30-2025-dan-13-2026',
+    'IV.6': 'business-capability-map-kemhan',
+    'IV.7': 'struktur-organisasi-kemhan-permenhan-30-2025-dan-13-2026-to-be',
+    'IV.8': 'business-capability-map-kemhan-to-be',
+    'IV.10': 'baseline-integrasi-antar-aplikasi-(silo)',
+    'IV.12': 'arsitektur-teknologi-baseline',
+}

@@ -1,0 +1,20 @@
+# dependencies (diinstal di dalam image)
+node_modules
+**/node_modules
+
+# rahasia — jangan pernah masuk image
+.env
+server/.env
+
+# output build & cache
+dist
+server/dist
+.vite
+
+# lain-lain
+.git
+*.log
+.DS_Store
+
+# data mentah sumber peta (tidak dipakai saat build)
+data-sumber

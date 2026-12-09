@@ -1,0 +1,37 @@
+{
+  "sumber": "Badan Informasi Geospasial (BIG)",
+  "dataset": "Batas Wilayah Administrasi Kabupaten/Kota, RBI skala 1:50.000",
+  "berkas": "RBI50K_ADMINISTRASI_KABKOTA_20230907.gdb",
+  "edisi": "2023-09-07",
+  "portal": "https://tanahair.indonesia.go.id",
+  "kode_wilayah": "Kemendagri (atribut KDPKAB)",
+  "diolah": "2026-09-26",
+  "parameter": {
+    "pulau_min_km2": 0.5,
+    "pulau_relatif": 0.1,
+    "sederhana_kab_m": 250,
+    "sederhana_kab_kecil_m": 40,
+    "sederhana_prov_m": 1000,
+    "pulau_nasional_min_km2": 10,
+    "kuantisasi": 100000,
+    "alat": "mapshaper@0.7.67"
+  },
+  "jumlah": {
+    "provinsi": 38,
+    "kabkota": 514
+  },
+  "laut": {
+    "sumber": "Flanders Marine Institute (VLIZ), Maritime Boundaries Geodatabase: ZEE v12 dan laut teritorial 12 mil laut v4 (2023)",
+    "portal": "https://www.marineregions.org",
+    "lisensi": "CC BY 4.0",
+    "catatan": "Perairan kepulauan diturunkan dari pita 12 mil laut + daratan (perkiraan)."
+  },
+  "negara": {
+    "sumber": "Natural Earth, Admin 0 – Countries 1:10m v5.1.1",
+    "portal": "https://www.naturalearthdata.com",
+    "lisensi": "Domain publik"
+  },
+  "pantai": {
+    "sederhana_m": 800
+  }
+}

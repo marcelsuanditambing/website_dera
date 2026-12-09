@@ -1,0 +1,537 @@
+{
+ "sumber": "Subbab IV.7–IV.8 tesis — dihasilkan otomatis oleh scripts/konten/build_content.py",
+ "roadmap": {
+  "no": "IV.7.6",
+  "title": "Roadmap Arsitektur",
+  "blocks": [
+   {
+    "t": "p",
+    "v": "Paket pekerjaan, ketergantungan, dan arsitektur transisi dirangkum menjadi roadmap arsitektur, sebagaimana ditunjukkan pada Gambar IV.15."
+   },
+   {
+    "t": "fig",
+    "no": "IV.15",
+    "cap": "Gambar IV.15 Roadmap Arsitektur",
+    "src": "/api/assets/gambar-iv-15-roadmap-arsitektur"
+   },
+   {
+    "t": "p",
+    "v": "Gambar IV.15 menempatkan setiap paket pekerjaan pada tiga horizon waktu, yaitu jangka pendek (2026), jangka menengah (2027–2028), dan jangka panjang (2029–2030). Penanda di bagian bawah menunjukkan saat tercapainya Arsitektur Transisi Tahap 1, Arsitektur Transisi Tahap 2, dan Arsitektur Target. Pada jangka pendek, WP-05 dibatasi pada desain dan penganggaran DRC, sedangkan pembangunannya dilakukan pada jangka menengah. WP-02 dimulai dengan pemetaan kompetensi digital, kemudian berjalan penuh pada jangka menengah, sedangkan WP-06 berjalan pada seluruh horizon sebagai pelindung paket lainnya."
+   }
+  ]
+ },
+ "ketergantungan": {
+  "blocks": [
+   {
+    "t": "p",
+    "v": "Tabel IV.29 menunjukkan bahwa sembilan dari dua belas ABB DERA diwujudkan pada Kemhan RI. ABB-05, ABB-06, dan ABB-09 tidak diwujudkan karena berada pada lingkup Mabes TNI. Sebagian paket menjadi prasyarat bagi paket lainnya, sebagaimana ditunjukkan pada Gambar IV.14."
+   },
+   {
+    "t": "fig",
+    "no": "IV.14",
+    "cap": "Gambar IV.14 Ketergantungan Paket Pekerjaan",
+    "src": "/api/assets/gambar-iv-14-ketergantungan-paket-pekerjaan"
+   },
+   {
+    "t": "p",
+    "v": "Gambar IV.14 menyusun paket pekerjaan dalam empat lapis. WP-01 menjadi fondasi karena tanpa mandat dan tata kelola, inisiatif teknis berisiko berjalan parsial. WP-03 dan WP-05 menyediakan data terstandar dan infrastruktur bagi WP-04. WP-07 baru dapat diwujudkan setelah data dapat dipertukarkan melalui WP-04, infrastruktur dan PACE tersedia melalui WP-05, serta jaringan terklasifikasi tersedia melalui WP-06. WP-06 digambarkan vertikal karena melindungi seluruh paket sejak jangka pendek. WP-02 digambarkan sebagai jalur paralel karena berjalan bersama paket teknis."
+   }
+  ]
+ },
+ "wp": [
+  {
+   "kode": "WP-01",
+   "nama": "Tata Kelola dan Organisasi Transformasi",
+   "inisiatif": [
+    "Pembentukan DTO dan Architecture Board",
+    "adopsi DERA",
+    "penetapan penyelenggara Satu Data Pertahanan",
+    "tata kelola portofolio aplikasi"
+   ],
+   "pj": "Biro Organisasi dan Tata Laksana; DTO",
+   "tujuan": [
+    {
+     "no": "3",
+     "teks": "Mengelola data pertahanan sebagai aset strategis pengambilan keputusan"
+    },
+    {
+     "no": "7",
+     "teks": "Menjamin tata kelola dan kepatuhan transformasi digital pertahanan"
+    }
+   ],
+   "sarana": "Penetapan regulasi dan penataan organisasi",
+   "biaya": "Rendah",
+   "skor": {
+    "manfaat": "2",
+    "biaya": "3",
+    "kesiapan": "2",
+    "ketergantungan": "3",
+    "total": "10"
+   },
+   "prioritas": "I",
+   "kesiapan": "Kepemimpinan dan tata kelola (sedang); regulasi (tinggi)",
+   "risiko": "Resistensi perubahan organisasi",
+   "mitigasi": "Mandat DTO ditetapkan sejak jangka pendek dengan dukungan pimpinan",
+   "abb": []
+  },
+  {
+   "kode": "WP-02",
+   "nama": "Proses Bisnis, Manajemen Perubahan, dan Talenta Digital",
+   "inisiatif": [
+    "Standardisasi proses lintas unit",
+    "mekanisme koordinasi lintas matra",
+    "manajemen perubahan",
+    "pengembangan talenta digital"
+   ],
+   "pj": "DTO; Biro Kepegawaian; Badan Pengembangan SDM Pertahanan",
+   "tujuan": [
+    {
+     "no": "1",
+     "teks": "Mewujudkan integrasi data dan sistem antara Kemhan RI, Mabes TNI, dan matra"
+    },
+    {
+     "no": "6",
+     "teks": "Meningkatkan kualitas layanan dan efektivitas personel"
+    }
+   ],
+   "sarana": "Standardisasi proses, pelatihan, dan rekrutmen",
+   "biaya": "Sedang",
+   "skor": {
+    "manfaat": "2",
+    "biaya": "2",
+    "kesiapan": "1",
+    "ketergantungan": "1",
+    "total": "6"
+   },
+   "prioritas": "III",
+   "kesiapan": "SDM digital (rendah–sedang)",
+   "risiko": "Keterbatasan SDM digital",
+   "mitigasi": "Pelatihan, rekrutmen, dan kerja sama kelembagaan berjalan paralel",
+   "abb": []
+  },
+  {
+   "kode": "WP-03",
+   "nama": "Satu Data Pertahanan",
+   "inisiatif": [
+    "Klasifikasi data, kamus data, dan standar penamaan",
+    "Portal Satu Data Pertahanan",
+    "kode referensi dan data induk"
+   ],
+   "pj": "Pusat Data dan Informasi; DTO (Bidang Tata Kelola Data)",
+   "tujuan": [
+    {
+     "no": "1",
+     "teks": "Mewujudkan integrasi data dan sistem antara Kemhan RI, Mabes TNI, dan matra"
+    },
+    {
+     "no": "3",
+     "teks": "Mengelola data pertahanan sebagai aset strategis pengambilan keputusan"
+    },
+    {
+     "no": "7",
+     "teks": "Menjamin tata kelola dan kepatuhan transformasi digital pertahanan"
+    }
+   ],
+   "sarana": "Penetapan regulasi data dan pengembangan sistem",
+   "biaya": "Sedang",
+   "skor": {
+    "manfaat": "3",
+    "biaya": "2",
+    "kesiapan": "1",
+    "ketergantungan": "2",
+    "total": "8"
+   },
+   "prioritas": "II",
+   "kesiapan": "Data dan interoperabilitas (rendah); regulasi (tinggi)",
+   "risiko": "Kompleksitas integrasi sistem legacy",
+   "mitigasi": "Standar data ditetapkan sebelum portal dibangun",
+   "abb": [
+    {
+     "abb": "ABB-03 Portal dan katalog data",
+     "sbb": "Portal Satu Data Pertahanan"
+    }
+   ]
+  },
+  {
+   "kode": "WP-04",
+   "nama": "Platform Integrasi dan Rasionalisasi Aplikasi",
+   "inisiatif": [
+    "Rasionalisasi aplikasi",
+    "Platform Integrasi Pertahanan",
+    "SSO/IAM",
+    "dasbor eksekutif"
+   ],
+   "pj": "Pusat Data dan Informasi; satuan kerja pemilik aplikasi",
+   "tujuan": [
+    {
+     "no": "1",
+     "teks": "Mewujudkan integrasi data dan sistem antara Kemhan RI, Mabes TNI, dan matra"
+    },
+    {
+     "no": "3",
+     "teks": "Mengelola data pertahanan sebagai aset strategis pengambilan keputusan"
+    },
+    {
+     "no": "6",
+     "teks": "Meningkatkan kualitas layanan dan efektivitas personel"
+    }
+   ],
+   "sarana": "Pengembangan sistem dan penggabungan aplikasi",
+   "biaya": "Sedang",
+   "skor": {
+    "manfaat": "3",
+    "biaya": "2",
+    "kesiapan": "1",
+    "ketergantungan": "2",
+    "total": "8"
+   },
+   "prioritas": "II",
+   "kesiapan": "Data dan interoperabilitas (rendah)",
+   "risiko": "Kompleksitas integrasi sistem legacy",
+   "mitigasi": "Integrasi bertahap melalui API dan standar terbuka",
+   "abb": [
+    {
+     "abb": "ABB-01 Layanan identitas dan akses tunggal",
+     "sbb": "Perluasan SSO Pusat Data dan Informasi menjadi SSO/IAM tingkat enterprise [39]"
+    },
+    {
+     "abb": "ABB-02 Layanan pertukaran data lintas entitas",
+     "sbb": "Platform Integrasi Pertahanan dengan API gateway"
+    },
+    {
+     "abb": "ABB-07 Analitik dan dukungan keputusan",
+     "sbb": "Dasbor eksekutif dan analitik pimpinan"
+    }
+   ]
+  },
+  {
+   "kode": "WP-05",
+   "nama": "Infrastruktur Pusat Data dan Jaringan",
+   "inisiatif": [
+    "DRC dan replikasi",
+    "virtualisasi dan kontainer",
+    "jaringan tersegmentasi",
+    "skema PACE"
+   ],
+   "pj": "Pusat Data dan Informasi",
+   "tujuan": [
+    {
+     "no": "1",
+     "teks": "Mewujudkan integrasi data dan sistem antara Kemhan RI, Mabes TNI, dan matra"
+    },
+    {
+     "no": "4",
+     "teks": "Menyediakan dukungan C6ISR yang terpadu bersama Mabes TNI"
+    },
+    {
+     "no": "5",
+     "teks": "Menjamin ketersediaan layanan pertahanan yang andal"
+    }
+   ],
+   "sarana": "Pembangunan DRC, jaringan, dan sarana komunikasi",
+   "biaya": "Tinggi",
+   "skor": {
+    "manfaat": "3",
+    "biaya": "1",
+    "kesiapan": "2",
+    "ketergantungan": "3",
+    "total": "9"
+   },
+   "prioritas": "I",
+   "kesiapan": "Infrastruktur teknologi (sedang)",
+   "risiko": "Keterbatasan anggaran dan waktu",
+   "mitigasi": "Investasi infrastruktur ditahapkan berdasarkan prioritas",
+   "abb": [
+    {
+     "abb": "ABB-08 Pusat data dan pemulihan bencana aktif-aktif",
+     "sbb": "Pusat data Pondok Labu dan DRC (usulan: Kemhan IKN)"
+    },
+    {
+     "abb": "ABB-10 Komunikasi berlapis PACE",
+     "sbb": "Skema PACE Kemhan RI berbasis serat optik, satelit, dan radio"
+    }
+   ]
+  },
+  {
+   "kode": "WP-06",
+   "nama": "Keamanan Siber dan Domain Klasifikasi",
+   "inisiatif": [
+    "Keamanan dasar dan VAPT",
+    "pusat operasi keamanan",
+    "jaringan operasional terklasifikasi dan gerbang lintas domain",
+    "kematangan level 3"
+   ],
+   "pj": "Pusat Siber dan Intelijen Teknologi Pertahanan; Pusat Data dan Informasi",
+   "tujuan": [
+    {
+     "no": "2",
+     "teks": "Memperkuat keamanan siber pertahanan secara menyeluruh"
+    },
+    {
+     "no": "4",
+     "teks": "Menyediakan dukungan C6ISR yang terpadu bersama Mabes TNI"
+    }
+   ],
+   "sarana": "Pengadaan perangkat keamanan dan pembentukan pusat operasi keamanan",
+   "biaya": "Sedang",
+   "skor": {
+    "manfaat": "2",
+    "biaya": "2",
+    "kesiapan": "2",
+    "ketergantungan": "3",
+    "total": "9"
+   },
+   "prioritas": "I",
+   "kesiapan": "Keamanan siber (sedang)",
+   "risiko": "Ancaman siber selama transisi",
+   "mitigasi": "Keamanan dasar didahulukan dan security by design diterapkan pada setiap paket",
+   "abb": [
+    {
+     "abb": "ABB-11 Jaringan operasional terklasifikasi dan gerbang lintas domain",
+     "sbb": "Jaringan Rahasia Kemhan RI yang terhubung dengan Mabes TNI"
+    },
+    {
+     "abb": "ABB-12 Pusat operasi keamanan",
+     "sbb": "Pusat operasi keamanan yang memadukan VAPT, SIEM, dan CSIRT yang telah ada"
+    }
+   ]
+  },
+  {
+   "kode": "WP-07",
+   "nama": "Dukungan C6ISR bersama Mabes TNI",
+   "inisiatif": [
+    "Standar pertukaran data situasi",
+    "hak akses dan pengembangan TPT tingkat strategis"
+   ],
+   "pj": "DTO; Badan Informasi dan Komunikasi Intelijen Pertahanan; Mabes TNI",
+   "tujuan": [
+    {
+     "no": "1",
+     "teks": "Mewujudkan integrasi data dan sistem antara Kemhan RI, Mabes TNI, dan matra"
+    },
+    {
+     "no": "3",
+     "teks": "Mengelola data pertahanan sebagai aset strategis pengambilan keputusan"
+    },
+    {
+     "no": "4",
+     "teks": "Menyediakan dukungan C6ISR yang terpadu bersama Mabes TNI"
+    }
+   ],
+   "sarana": "Penetapan standar dan pengembangan TPT bersama Mabes TNI",
+   "biaya": "Sedang",
+   "skor": {
+    "manfaat": "3",
+    "biaya": "2",
+    "kesiapan": "1",
+    "ketergantungan": "1",
+    "total": "7"
+   },
+   "prioritas": "II",
+   "kesiapan": "Data dan interoperabilitas (rendah)",
+   "risiko": "Penerapan DERA tidak seragam antarorganisasi",
+   "mitigasi": "Standar pertukaran data ditetapkan bersama Mabes TNI melalui Architecture Board",
+   "abb": [
+    {
+     "abb": "ABB-04 Gambaran situasi bersama",
+     "sbb": "TPT tingkat strategis"
+    }
+   ]
+  }
+ ],
+ "tahap": [
+  {
+   "nama": "Tahap 1: Fondasi Tata Kelola dan Standar",
+   "periode": "2026",
+   "fokus": "WP-01, WP-05 dan WP-06 (Prioritas I); inisiatif jangka pendek WP-03, WP-04, dan WP-07; pemetaan kompetensi WP-02",
+   "keputusan": "Tinjauan Arsitektur Transisi Tahap 1",
+   "kolomTransisi": "Transisi Tahap 1 (Fondasi Tata Kelola dan Standar)",
+   "transisi": [
+    {
+     "domain": "Bisnis",
+     "isi": "DTO dan Architecture Board berjalan; DERA diadopsi"
+    },
+    {
+     "domain": "Data",
+     "isi": "Penyelenggara Satu Data, klasifikasi, dan kamus data ditetapkan"
+    },
+    {
+     "domain": "Aplikasi",
+     "isi": "Peta rasionalisasi aplikasi tersedia"
+    },
+    {
+     "domain": "Teknologi",
+     "isi": "Desain dan penganggaran DRC, keamanan dasar tersedia"
+    },
+    {
+     "domain": "C6ISR",
+     "isi": "Standar pertukaran data situasi dan hak akses TPT ditetapkan"
+    }
+   ]
+  },
+  {
+   "nama": "Tahap 2: Integrasi Data dan Platform",
+   "periode": "2027–2028",
+   "fokus": "Pembangunan DRC (WP-05); WP-03 dan WP-04 (Prioritas II); WP-07 mulai dikembangkan; WP-02 berjalan penuh",
+   "keputusan": "Tinjauan Arsitektur Transisi Tahap 2",
+   "kolomTransisi": "Transisi Tahap 2 (Integrasi Data dan Platform)",
+   "transisi": [
+    {
+     "domain": "Bisnis",
+     "isi": "Proses bisnis terstandar; koordinasi lintas matra terlembaga"
+    },
+    {
+     "domain": "Data",
+     "isi": "Portal Satu Data Pertahanan beroperasi"
+    },
+    {
+     "domain": "Aplikasi",
+     "isi": "Platform integrasi dan SSO/IAM beroperasi; aplikasi berfungsi serupa digabungkan"
+    },
+    {
+     "domain": "Teknologi",
+     "isi": "DRC dibangun, Virtualisasi, jaringan tersegmentasi, PACE, pusat operasi keamanan, dan jaringan terklasifikasi beroperasi"
+    },
+    {
+     "domain": "C6ISR",
+     "isi": "TPT tingkat strategis dikembangkan"
+    }
+   ]
+  },
+  {
+   "nama": "Tahap 3: Pertahanan Cerdas Terintegrasi",
+   "periode": "2029–2030",
+   "fokus": "Penyelesaian WP-07 dan WP-02 (Prioritas III) serta seluruh paket",
+   "keputusan": "Tinjauan arsitektur target dan Request for Architecture Work siklus berikutnya",
+   "kolomTransisi": "Arsitektur Target (Pertahanan Cerdas Terintegrasi)",
+   "transisi": [
+    {
+     "domain": "Bisnis",
+     "isi": "Budaya transformasi berkelanjutan"
+    },
+    {
+     "domain": "Data",
+     "isi": "Interoperabilitas dengan Portal Satu Data Indonesia"
+    },
+    {
+     "domain": "Aplikasi",
+     "isi": "Aplikasi terintegrasi penuh; dasbor eksekutif beroperasi"
+    },
+    {
+     "domain": "Teknologi",
+     "isi": "Pusat data dan DRC aktif-aktif; kematangan keamanan siber level 3"
+    },
+    {
+     "domain": "C6ISR",
+     "isi": "TPT beroperasi bersama Mabes TNI"
+    }
+   ]
+  }
+ ],
+ "prioritasTeks": [
+  {
+   "t": "p",
+   "v": "Prioritas paket pekerjaan ditentukan berdasarkan empat kriteria dengan skor 1–3, yaitu:"
+  },
+  {
+   "t": "p",
+   "v": "1. manfaat strategis, berdasarkan jumlah tujuan strategis pada Tabel IV.33 (satu tujuan = 1, dua tujuan = 2, tiga tujuan = 3);"
+  },
+  {
+   "t": "p",
+   "v": "2. biaya, berdasarkan kelas biaya pada Tabel IV.33 (tinggi = 1, sedang = 2, rendah = 3);"
+  },
+  {
+   "t": "p",
+   "v": "3. kesiapan, berdasarkan tingkat kesiapan terendah pada Tabel IV.30 (rendah atau rendah–sedang = 1, sedang = 2, tinggi = 3); dan"
+  },
+  {
+   "t": "p",
+   "v": "4. ketergantungan, berdasarkan jumlah paket yang mensyaratkan paket tersebut pada Gambar IV.14 (tidak ada = 1, satu paket = 2, dua paket atau lebih = 3)."
+  },
+  {
+   "t": "p",
+   "v": "Skor keempat kriteria dijumlahkan dengan rentang 4–12. Paket dengan skor 9–12 ditetapkan sebagai Prioritas I, skor 7–8 sebagai Prioritas II, dan skor 4–6 sebagai Prioritas III. Hasilnya disajikan pada Tabel IV.34."
+  },
+  {
+   "t": "p",
+   "v": "Tabel IV.34 menunjukkan bahwa Prioritas I terdiri atas WP-01, WP-05, dan WP-06. Ketiganya menjadi prasyarat atau pelindung paket lainnya, dan WP-05 menutup risiko terbesar, yaitu titik tunggal kegagalan pusat data. Karena biayanya tinggi, WP-05 Tahap 1 dimulai dari desain dan penganggaran. Skor ketergantungan WP-06 dihitung dari perannya melindungi seluruh paket. Prioritas menunjukkan urutan pemusatan sumber daya, bukan tingkat kepentingan. WP-07 memiliki manfaat strategis tinggi, tetapi berada pada Prioritas II karena kesiapannya rendah dan bergantung pada tiga paket lainnya."
+  }
+ ],
+ "tabel": {
+  "IV.31": {
+   "t": "table",
+   "header": [
+    "Domain",
+    "Transisi Tahap 1 (Fondasi Tata Kelola dan Standar)",
+    "Transisi Tahap 2 (Integrasi Data dan Platform)",
+    "Arsitektur Target (Pertahanan Cerdas Terintegrasi)"
+   ],
+   "rows": [
+    [
+     "Bisnis",
+     "DTO dan Architecture Board berjalan; DERA diadopsi",
+     "Proses bisnis terstandar; koordinasi lintas matra terlembaga",
+     "Budaya transformasi berkelanjutan"
+    ],
+    [
+     "Data",
+     "Penyelenggara Satu Data, klasifikasi, dan kamus data ditetapkan",
+     "Portal Satu Data Pertahanan beroperasi",
+     "Interoperabilitas dengan Portal Satu Data Indonesia"
+    ],
+    [
+     "Aplikasi",
+     "Peta rasionalisasi aplikasi tersedia",
+     "Platform integrasi dan SSO/IAM beroperasi; aplikasi berfungsi serupa digabungkan",
+     "Aplikasi terintegrasi penuh; dasbor eksekutif beroperasi"
+    ],
+    [
+     "Teknologi",
+     "Desain dan penganggaran DRC, keamanan dasar tersedia",
+     "DRC dibangun, Virtualisasi, jaringan tersegmentasi, PACE, pusat operasi keamanan, dan jaringan terklasifikasi beroperasi",
+     "Pusat data dan DRC aktif-aktif; kematangan keamanan siber level 3"
+    ],
+    [
+     "C6ISR",
+     "Standar pertukaran data situasi dan hak akses TPT ditetapkan",
+     "TPT tingkat strategis dikembangkan",
+     "TPT beroperasi bersama Mabes TNI"
+    ]
+   ],
+   "no": "IV.31",
+   "title": "Tabel IV.31 Arsitektur Transisi per Domain"
+  },
+  "IV.35": {
+   "t": "table",
+   "header": [
+    "Tahap",
+    "Periode",
+    "Fokus Paket Pekerjaan",
+    "Titik Keputusan"
+   ],
+   "rows": [
+    [
+     "Tahap 1: Fondasi Tata Kelola dan Standar",
+     "2026",
+     "WP-01, WP-05 dan WP-06 (Prioritas I); inisiatif jangka pendek WP-03, WP-04, dan WP-07; pemetaan kompetensi WP-02",
+     "Tinjauan Arsitektur Transisi Tahap 1"
+    ],
+    [
+     "Tahap 2: Integrasi Data dan Platform",
+     "2027–2028",
+     "Pembangunan DRC (WP-05); WP-03 dan WP-04 (Prioritas II); WP-07 mulai dikembangkan; WP-02 berjalan penuh",
+     "Tinjauan Arsitektur Transisi Tahap 2"
+    ],
+    [
+     "Tahap 3: Pertahanan Cerdas Terintegrasi",
+     "2029–2030",
+     "Penyelesaian WP-07 dan WP-02 (Prioritas III) serta seluruh paket",
+     "Tinjauan arsitektur target dan Request for Architecture Work siklus berikutnya"
+    ]
+   ],
+   "no": "IV.35",
+   "title": "Tabel IV.35 Tahapan Migrasi 2026–2030"
+  }
+ }
+}
