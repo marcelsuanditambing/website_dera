@@ -97,7 +97,10 @@
             <template v-if="w.abb.length">
               <p class="wp__k">ABB → SBB</p>
               <ul class="wp__ul wp__ul--abb">
-                <li v-for="a in w.abb" :key="a.abb"><strong>{{ a.abb }}</strong> → {{ tanpaRujukan(a.sbb) }}</li>
+                <li v-for="a in w.abb" :key="a.abb">
+                  <strong :class="{ 'abb-tip': keteranganAbb(kodeAbb(a.abb)) }" :title="keteranganAbb(kodeAbb(a.abb))">{{ a.abb }}</strong>
+                  → {{ tanpaRujukan(a.sbb) }}
+                </li>
               </ul>
             </template>
 
@@ -156,6 +159,7 @@
 <script setup>
 import { computed, onMounted, ref } from 'vue';
 import PhaseBlocks from '@/components/PhaseBlocks.vue';
+import { keteranganAbb } from '@/data/dera/abb.js';
 
 const data = ref(null);
 const loadErr = ref(false);
@@ -192,6 +196,7 @@ const paket = computed(() => {
   });
 });
 
+const kodeAbb = (s) => (/ABB-\d{2}/.exec(s || '') || [''])[0];
 const kapital = (s) => (s ? s.charAt(0).toUpperCase() + s.slice(1) : s);
 const tanpaRujukan = (s) => (s || '').replace(/\s*\[\d+(?:\s*[,–-]\s*\d+)*\]/g, '');
 </script>
@@ -271,6 +276,7 @@ const tanpaRujukan = (s) => (s || '').replace(/\s*\[\d+(?:\s*[,–-]\s*\d+)*\]/g
 .wp__ul--abb { list-style: none; padding-left: 0; }
 .wp__ul--abb li { margin-bottom: 0.2rem; }
 .wp__ul--abb strong { color: var(--ink); }
+.abb-tip { cursor: help; text-decoration: underline dotted #c68a12; text-underline-offset: 3px; }
 .wp__ul--tj { list-style: none; padding-left: 0; }
 .wp__ul--tj li { display: flex; gap: 0.45rem; margin-bottom: 0.2rem; }
 .tj { flex: none; width: 1.35rem; height: 1.35rem; border-radius: 50%; display: grid; place-items: center; font-size: 0.74rem; font-weight: 800; background: var(--ink); color: var(--gold-soft); margin-top: 0.05rem; }

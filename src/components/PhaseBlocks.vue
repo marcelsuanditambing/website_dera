@@ -1,8 +1,8 @@
 <template>
   <div class="blocks">
     <template v-for="(b, i) in blocks" :key="i">
-      <!-- Butir bernomor dari tesis ("1. Organisasi. ...") -->
-      <p v-if="b.t === 'p' && butir(b.v)" class="para para--item">
+      <!-- Butir bernomor ("1. Organisasi. ...") atau berkode ("ABB-01 Layanan ..., yaitu ...") -->
+      <p v-if="b.t === 'p' && butir(b.v)" class="para para--item" :class="{ 'para--kode': butir(b.v).kode }">
         <span class="item-no">{{ butir(b.v).no }}</span>
         <span><strong v-if="butir(b.v).lead">{{ butir(b.v).lead }}</strong>{{ butir(b.v).rest }}</span>
       </p>
@@ -84,6 +84,13 @@ const cache = new Map();
 function butir(v) {
   if (cache.has(v)) return cache.get(v);
   let out = null;
+  // butir berkode, mis. penjelasan ABB di bawah Tabel III.20
+  const k = /^((?:ABB|KR|WP)-\d{2})\s+([^.;:]{2,90}?)(, yaitu .+)$/s.exec(v);
+  if (k) {
+    out = { no: k[1], lead: k[2], rest: k[3], kode: true };
+    cache.set(v, out);
+    return out;
+  }
   const m = /^(\d{1,2})\.\s+(.+)$/s.exec(v);
   if (m) {
     const isi = m[2];
@@ -113,6 +120,7 @@ function butir(v) {
   margin-bottom: 0.65rem;
   text-align: left;
 }
+.para--kode { grid-template-columns: 4.6rem minmax(0, 1fr); }
 .item-no { font-weight: 700; color: #c68a12; }
 .para--item strong { color: #17213a; }
 .para--lead {

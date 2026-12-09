@@ -3,7 +3,7 @@
     <header class="jadc2__head">
       <h1>
         TPT C6ISR — Tampilan Pemantauan Terpusat
-        <span class="jadc2__label" title="ABB-04 Gambaran situasi bersama (pola P1 dan P2)">Prototipe ABB-04</span>
+        <span class="jadc2__label" :title="ketAbb04">Prototipe ABB-04</span>
       </h1>
       <p class="jadc2__sub">
         <strong>Gambaran situasi bersama:</strong> pilih wilayah atau tandai titik di peta — sistem menampilkan
@@ -67,10 +67,14 @@
 import { ref, shallowRef, computed, watch, provide, onBeforeUnmount } from 'vue';
 import { useJadc2 } from '@/data/jadc2/useJadc2.js';
 import { buatSimulasi } from '@/data/jadc2/simulasi/useSimulasi.js';
+import { keteranganAbb } from '@/data/dera/abb.js';
 import JadcSelektor from '@/components/jadc2/JadcSelektor.vue';
 import JadcHasil from '@/components/jadc2/JadcHasil.vue';
 import JadcTitik from '@/components/jadc2/JadcTitik.vue';
 import JadcSimPanel from '@/components/jadc2/JadcSimPanel.vue';
+
+// keterangan ABB-04 dari penjelasan ABB di III.4.8 (tooltip label prototipe)
+const ketAbb04 = keteranganAbb('ABB-04') || 'ABB-04 Gambaran situasi bersama';
 
 const { loading, error, hasil, pilih, kosongkan, resolveChain } = useJadc2();
 

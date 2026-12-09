@@ -20,7 +20,7 @@ Kementerian Pertahanan RI"** (Magister Informatika ITB). DERA = *Defense Enterpr
 ## Struktur folder
 
 ```
-dera-kemhan/
+website_dera/
 ├── index.html, vite.config.js, package.json
 ├── Dockerfile, docker-compose.yml       # satu container: SPA + API
 ├── public/favicon.svg
@@ -144,15 +144,25 @@ Folder `data-sumber/` (±150 MB, data mentah peta) tidak ikut karena hanya dipak
 salin folder itu dari repo `transformasi_kemhan`. Folder ini sudah masuk `.gitignore` agar tidak
 ter-commit.
 
-## Push ke repo baru
+## Push ke GitHub (repo `website_dera`)
+
+**Pertama kali** (repo masih kosong):
 
 ```bash
-unzip dera-kemhan.zip && cd dera-kemhan
+unzip website_dera.zip && cd website_dera
 git init -b main
 git add .
 git commit -m "DERA: demo arsitektur referensi pertahanan berbasis C6ISR"
-git remote add origin https://github.com/<akun>/<repo-baru>.git
+git remote add origin https://github.com/<akun>/website_dera.git
 git push -u origin main
+```
+
+**Memperbarui** repo yang sudah ada: salin isi zip menimpa folder klon (folder `.git` tetap), lalu:
+
+```bash
+git add -A
+git commit -m "Perbarui konten DERA"
+git push
 ```
 
 `server/.env` tidak ikut di zip dan sudah di-*gitignore*. Cara membuatnya ada di [AUTH-SETUP.md](AUTH-SETUP.md).

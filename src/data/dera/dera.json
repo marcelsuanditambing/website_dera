@@ -949,7 +949,59 @@
       },
       {
        "t": "p",
-       "v": "Tabel III.20 menunjukkan bahwa setiap ABB terhubung dengan pola dan kebutuhan arsitektur referensi. Kedudukan ABB terhadap posisi teknis dan arsitektur turunan ditunjukkan pada Gambar III.6."
+       "v": "Tabel III.20 menunjukkan bahwa setiap ABB terhubung dengan pola dan kebutuhan arsitektur referensi. Fungsi setiap ABB dijelaskan sebagai berikut."
+      },
+      {
+       "t": "p",
+       "v": "ABB-01 Layanan identitas dan akses tunggal, yaitu layanan yang mengelola identitas pengguna dan hak aksesnya secara terpusat, sehingga satu identitas dapat digunakan untuk mengakses seluruh aplikasi sesuai hak akses dan domain klasifikasinya. ABB ini menjadi dasar kendali akses pada pola P5."
+      },
+      {
+       "t": "p",
+       "v": "ABB-02 Layanan pertukaran data lintas entitas, yaitu layanan integrasi yang mengalirkan data antaraplikasi dan antarorganisasi pertahanan melalui antarmuka pemrograman aplikasi standar dan kamus data bersama, sehingga aplikasi tidak perlu dihubungkan satu per satu. ABB ini mewujudkan pola P6."
+      },
+      {
+       "t": "p",
+       "v": "ABB-03 Portal dan katalog data, yaitu sarana untuk mendaftarkan, menemukan, dan membagipakaikan data beserta metadatanya sesuai prinsip Satu Data Indonesia dan Satu Data Pertahanan [70], [11]. ABB ini melengkapi ABB-02 pada pola P6."
+      },
+      {
+       "t": "p",
+       "v": "ABB-04 Gambaran situasi bersama, yaitu aplikasi yang menyajikan tampilan situasi operasional yang sama bagi tingkat strategis, operasional, dan pelaksana sesuai hak aksesnya. ABB ini menjadi titik temu pola P1 dan P2."
+      },
+      {
+       "t": "p",
+       "v": "ABB-05 Fusi data multi-sensor, yaitu aplikasi yang menggabungkan data dari beberapa sensor dan sumber intelijen tentang objek yang sama, misalnya radar, kamera elektro-optik, dan citra satelit, menjadi satu jejak (track) objek dengan posisi dan identitas yang lebih akurat daripada data satu sensor [Hall & Llinas 1997]. Hasil fusi menjadi masukan ABB-04 pada tahap pemahaman situasi dalam pola P1."
+      },
+      {
+       "t": "p",
+       "v": "ABB-06 Antarmuka komando-kendali dengan sistem tempur, yaitu antarmuka standar yang meneruskan perintah dari aplikasi komando-kendali ke sistem senjata dan platform unsur penindak, serta mengembalikan status dan hasil penindakan sebagai umpan balik. ABB ini menutup siklus pada pola P1."
+      },
+      {
+       "t": "p",
+       "v": "ABB-07 Analitik dan dukungan keputusan, yaitu aplikasi yang mengolah data operasional dan administrasi menjadi informasi, indikator, dan alternatif tindakan bagi pimpinan, termasuk melalui dasbor, big data, dan kecerdasan buatan. ABB ini mendukung tahap keputusan pada pola P1."
+      },
+      {
+       "t": "p",
+       "v": "ABB-08 Pusat data dan pemulihan bencana aktif-aktif, yaitu pasangan pusat data utama dan pusat pemulihan bencana yang beroperasi bersamaan, sehingga layanan tetap berjalan ketika salah satu lokasi terganggu. ABB ini menjadi tingkat pusat pada pola P3."
+      },
+      {
+       "t": "p",
+       "v": "ABB-09 Node komputasi edge, yaitu sumber daya komputasi yang ditempatkan dekat sumber data dan pengguna, seperti pangkalan, pusat komando wilayah, dan platform. Node ini mengolah data setempat sehingga layanan dapat beroperasi mandiri dalam waktu terbatas ketika koneksi ke pusat data terputus, lalu menyinkronkan data setelah koneksi pulih [Shi dkk. 2016]. ABB ini melengkapi ABB-08 pada pola P3."
+      },
+      {
+       "t": "p",
+       "v": "ABB-10 Komunikasi berlapis PACE, yaitu susunan jalur komunikasi primary, alternate, contingency, dan emergency, misalnya serat optik, satelit, dan radio, yang digunakan berurutan ketika jalur sebelumnya tidak tersedia [68]. ABB ini mewujudkan pola P4."
+      },
+      {
+       "t": "p",
+       "v": "ABB-11 Jaringan operasional terklasifikasi dan gerbang lintas domain, yaitu jaringan terpisah untuk informasi Rahasia yang hanya bertukar data dengan jaringan administrasi melalui gerbang lintas domain. Gerbang ini memeriksa dan mengendalikan setiap pertukaran data antardomain klasifikasi. ABB ini mewujudkan pola P5."
+      },
+      {
+       "t": "p",
+       "v": "ABB-12 Pusat operasi keamanan, yaitu unit dan sarana yang memantau, mendeteksi, dan menanggapi insiden keamanan siber secara terus-menerus pada seluruh domain klasifikasi. ABB ini mewujudkan pertahanan siber pada seluruh lapisan dalam pola P5."
+      },
+      {
+       "t": "p",
+       "v": "Kedudukan ABB terhadap posisi teknis dan arsitektur turunan ditunjukkan pada Gambar III.6."
       },
       {
        "t": "fig",
@@ -1271,7 +1323,7 @@
       },
       {
        "t": "p",
-       "v": "Adopsi DERA dapat dilakukan bertahap sesuai kematangan arsitektur organisasi, yaitu sejauh mana organisasi telah beralih dari sistem yang terpisah (business silos) menuju teknologi, data, dan proses yang terstandar dan terintegrasi [41] (II.3.2). Organisasi yang masih berada pada tahap business silos, memulai dari tahap fondasi kemudian melanjutkan ke tahap berikutnya seiring meningkatnya kematangan arsitektur. Tahapan adopsi tersebut adalah sebagai berikut."
+       "v": "Adopsi DERA dapat dilakukan bertahap sesuai kematangan arsitektur organisasi, yaitu sejauh mana organisasi telah beralih dari sistem yang terpisah (business silos) menuju teknologi, data, dan proses yang terstandar dan terintegrasi [41] (II.3.2). Organisasi yang masih berada pada tahap business silos memulai dari tahap fondasi, kemudian melanjutkan ke tahap berikutnya seiring meningkatnya kematangan arsitektur. Tahapan adopsi tersebut adalah sebagai berikut."
       },
       {
        "t": "p",
